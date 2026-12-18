@@ -1,0 +1,18 @@
+# Build output
+build/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.axf
+
+# Local editor settings
+.vscode/
+.idea/
+*.swp
+*~
